@@ -2,6 +2,7 @@ plugins {
     alias(libs.plugins.android.application)
 }
 
+
 android {
     namespace = "com.example.slowboat"
     compileSdk = 35
@@ -15,7 +16,6 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
-
     buildTypes {
         release {
             isMinifyEnabled = false
@@ -29,6 +29,8 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+
+
 }
 
 dependencies {
@@ -40,4 +42,17 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
+
+    /* Mapsforge dependencies MAP */
+    implementation("com.github.mapsforge.mapsforge:mapsforge-core:0.27.0@jar")
+    implementation("com.github.mapsforge.mapsforge:mapsforge-map:0.27.0@jar")
+    implementation("com.github.mapsforge.mapsforge:mapsforge-map-reader:0.27.0@jar")
+    implementation("com.github.mapsforge.mapsforge:mapsforge-themes:0.27.0@jar")
+    implementation("com.github.mapsforge.mapsforge:mapsforge-map-android:0.27.0@jar")
+    implementation("com.caverock:androidsvg:1.4")
+
+    /* Mapsforge dependencies POI */
+    implementation("com.github.mapsforge.mapsforge:mapsforge-core:0.27.0@jar")
+    implementation("com.github.mapsforge.mapsforge:mapsforge-poi:0.27.0@jar")
+    implementation("com.github.mapsforge.mapsforge:mapsforge-poi-android:0.27.0@jar")
 }
